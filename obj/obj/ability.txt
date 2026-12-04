@@ -77,12 +77,12 @@ Party's magic damage taken reduced|by 25%.
 Medic
 Medic
 Medic
-Recover party HP during battle.
+Recover party HP between battles.
 //entry 16 -----------------------
 Regenerator
 Regenerator
 Regenerator
-Recover own HP during battle.
+Recover own HP between battles.
 //entry 17 -----------------------
 Sickening
 Sickening
