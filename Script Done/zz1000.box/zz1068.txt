@@ -1,6 +1,6 @@
 ﻿<music 12>
 <background "ev049a00.agf" 10>
-<name "エカテー" "!TA0057"><name "Ekate" "!TA0057">
+<name "Ekate" "!TA0057">
 "You'll go no further."
 #
 <name "Warrior Adventurer" "!ZD0055">
