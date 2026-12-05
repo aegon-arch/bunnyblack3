@@ -25,136 +25,136 @@ Try to build different kinds of housing.
 //entry 12 -----------------------
 Certain allies want a certain kind of building.
 //entry 13 -----------------------
-施設を成長させるには、内政！
+To develop your facilities, use domestic affairs!
 //entry 14 -----------------------
-意外と重要、内政！
+Domestic affairs matter more than you'd think!
 //entry 15 -----------------------
-仲間が余っているなら、街の役職につけよう！
+If you have allies to spare, assign them to civic positions!
 //entry 16 -----------------------
 There are no useless buildings!
 //entry 17 -----------------------
-Ｈなイベントは、ダークスの様子で！
+H events depend on Darx's mood!
 //entry 18 -----------------------
-遠征＝探索の認識で。
+Think of expeditions as exploration.
 //entry 19 -----------------------
-耐性はそれなりに重要。
+Resistances are fairly important.
 //entry 20 -----------------------
-ダウンしてもゲームオーバーじゃない。
+Being downed isn't game over.
 //entry 21 -----------------------
-休憩すると、ダウンからの復帰が早くなる。
+Resting speeds up recovery from being downed.
 //entry 22 -----------------------
-マクドゥ攻略の鍵は、マクドゥの試練を|どれだけ早くクリアするか。
+The key to beating Macdo is how fast|you clear Macdo's trials.
 //entry 23 -----------------------
-休憩で読める本がある。
+There are books you can read while resting.
 //entry 24 -----------------------
-敵が強い時は無理をするな！
+Don't push it when the enemy is strong!
 //entry 25 -----------------------
-ダークス宮がキツイ時は、|警備砦を作ろう！
+When Darx's Palace gets tough,|build a Garrison!
 //entry 26 -----------------------
-放置すると、地味に痛いダークス宮！
+Leave Darx's Palace alone and it will steadily wear you down!
 //entry 27 -----------------------
-ガヴァメント能力は、|ガヴァメントポジションに居る時に役立つ。
+Government abilities help while|you're in a government position.
 //entry 28 -----------------------
-時々、メンバーを入れ替えてみよう。
+Try swapping out party members once in a while.
 //entry 29 -----------------------
-勝てないと思った時は、スキルを見直そう。
+When you think you can't win, review your skills.
 //entry 30 -----------------------
-スキルは付け替えられる！
+Skills can be swapped out!
 //entry 31 -----------------------
-ミアルテの街に対する攻撃を長く放置してはいけない。
+Don't leave attacks on Miartei's city alone for long.
 //entry 32 -----------------------
-千樹庭や炎山洞で鍛えよう！
+Train in the Arboreal Garden or the Volcano Caverns!
 //entry 33 -----------------------
-雷貨の雲で鍛えよう！
+Train in the Thunder Nimbus!
 //entry 34 -----------------------
-資金や資源、食料のギリギリ運用は避けよう。
+Avoid running your funds, resources, and food down to the wire.
 //entry 35 -----------------------
-宝箱の大半が運！
+Most treasure chests are luck!
 //entry 36 -----------------------
-戦闘に負けると、ルーアルテは一回お休みする。
+If you lose a battle, Ruarte sits out once.
 //entry 37 -----------------------
-苦しい時は、街を見直そう！
+When things get tough, take another look at your city!
 //entry 38 -----------------------
-Ｈシーンは、ダークスの様子で。
+H scenes depend on Darx's mood.
 //entry 39 -----------------------
-Ｈシーンは、視察関連で。
+H scenes are tied to inspections.
 //entry 40 -----------------------
-イベントはイベントの宝庫？
+Events are a treasure trove of events?
 //entry 41 -----------------------
-たまには休憩も。
+Take a break once in a while.
 //entry 42 -----------------------
-施設が条件のイベントもあります。
+Some events require certain facilities.
 //entry 43 -----------------------
-住民数には注意。
+Mind your population.
 //entry 44 -----------------------
-失敗を恐れずに。
+Don't be afraid to fail.
 //entry 45 -----------------------
-ゲームオーバーは突然に。
+Game over comes suddenly.
 //entry 46 -----------------------
-街役職で、迷宮関係は経験値が貰える。
+Dungeon-related civic positions earn experience.
 //entry 47 -----------------------
-ダークス宮への侵入者は、|街の発展具合やストーリー進行で増える。
+Intruders in Darx's Palace grow with|your city's development and story progress.
 //entry 48 -----------------------
-遠征時、無理だと思ったら帰るのも手。
+On expeditions, heading home when it feels hopeless is also an option.
 //entry 49 -----------------------
-無理せず、細かな帰還。
+Don't push yourself. Head back often.
 //entry 50 -----------------------
-地味に内政は効果がある。
+Domestic affairs quietly pay off.
 //entry 51 -----------------------
-邪魔回復の能力を持つ敵に注意。
+Watch out for enemies with troublesome healing.
 //entry 52 -----------------------
-オススメは、サーシャ！
+Our pick: Sasha!
 //entry 53 -----------------------
-オススメは、白夜！
+Our pick: Byakuya!
 //entry 54 -----------------------
-オススメは、ライエル！
+Our pick: Lyle!
 //entry 55 -----------------------
-オススメは、ライカ！
+Our pick: Laika!
 //entry 56 -----------------------
-オススメは、アルトマン！
+Our pick: Altmann!
 //entry 57 -----------------------
-オススメは、フワワ！
+Our pick: Fuwawa!
 //entry 58 -----------------------
-オススメは、ルリエス！
+Our pick: Luriess!
 //entry 59 -----------------------
-オススメは、ベリアルト十三世！
+Our pick: Berialto XIII!
 //entry 60 -----------------------
-治療所はオススメ！
+The Clinic comes highly recommended!
 //entry 61 -----------------------
-警備砦はオススメ！
+The Garrison comes highly recommended!
 //entry 62 -----------------------
-スキル、○○三連、○○五連は便利。
+Triple- and quintuple-hit skills are handy.
 //entry 63 -----------------------
-ＭＡＰを踏破すると、金コイン！
+Fully explore a MAP to get gold coins!
 //entry 64 -----------------------
-ＭＡＰをある程度踏破すると、|地図を持っているのと同じ状態になる。
+Explore a MAP far enough and it's|as if you hold its map.
 //entry 65 -----------------------
-異常状態は、スキルのリフで回復。
+Cure status ailments with the Remedy skill.
 //entry 66 -----------------------
-スキルのリフ、万能！
+The Remedy skill is a cure-all!
 //entry 67 -----------------------
-スキルのリフ、優秀過ぎ！
+The Remedy skill is just too good!
 //entry 68 -----------------------
-リザーブ能力を忘れるな！
+Don't forget reserve abilities!
 //entry 69 -----------------------
-リザーブ能力を上手く使おう！
+Make good use of reserve abilities!
 //entry 70 -----------------------
-序盤の食料は大事だ。
+Food matters a lot early on.
 //entry 71 -----------------------
-住民不在の街は動かない。
+A city with no residents doesn't function.
 //entry 72 -----------------------
-倒せない敵が居たら、属性を考えよう。
+If there's an enemy you can't beat, think about elements.
 //entry 73 -----------------------
-不意に訪れる一撃死。（必殺攻撃）
+Sudden instant death can strike without warning. (Lethal attacks)
 //entry 74 -----------------------
-ウィンドウを隠し、街の様子を見てみよう。
+Hide the window and take in the city.
 //entry 75 -----------------------
-色々と配置してみよう。
+Try placing all sorts of things.
 //entry 76 -----------------------
-どこかの迷宮の奥にある宝箱は、|何度でも取れるらしい。
+Treasure chests deep in some dungeons can|apparently be looted over and over.
 //entry 77 -----------------------
-大吉。
+Great luck.
 //entry 78 -----------------------
-小吉。
+Small luck.
 //entry 79 -----------------------
-はずれ。
+No luck.

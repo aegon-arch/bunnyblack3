@@ -176,7 +176,7 @@ Onslaught
 打撃
 敵３
 *
-Target: Multiple Enemies Striking
+Target: Multiple Enemies|Damage: Striking
 Each blow knocks them more off|balance.
 //entry 20 -----------------------
 払い
@@ -1247,7 +1247,7 @@ Remedy
 異常回復
 味単
 毒-100|麻痺-100|混乱-100|攻撃ダウン-100|防御ダウン-100|回避ダウン-100|速度ダウン-100
-Target: Single Ally|Recover Ailments|(Targets All Allies Outside Battle)
+Target: Single Ally|Recover Ailments|(All Allies Outside Battle)
 Don't underestimate status effects.
 //entry 139 -----------------------
 全リフ
@@ -1566,7 +1566,7 @@ Target: Single Enemy|Damage: Slashing
 An unforgettable skill
 //entry 174 -----------------------
 固定／逆乱れ斬り
-Inverse Chaos Slash
+Chaos Slash
 *
 斬撃
 敵３
@@ -2529,7 +2529,7 @@ Target: Single Enemy|Damage: Dark
 An unforgettable skill
 //entry 281 -----------------------
 固定／迫る闇
-Encroaching Darkness
+Advancing Darkness
 *
 闇
 敵４
@@ -2615,7 +2615,7 @@ Fairy Needle
 異常回復
 味単
 毒-100|麻痺-100|混乱-100|攻撃ダウン-100|防御ダウン-100|回避ダウン-100|速度ダウン-100
-Target: Single Ally|Recover Ailments|(Targets All Allies Outside Battle)
+Target: Single Ally|Recover Ailments|(All Allies Outside Battle)
 An unforgettable skill
 //entry 291 -----------------------
 固定／復元
